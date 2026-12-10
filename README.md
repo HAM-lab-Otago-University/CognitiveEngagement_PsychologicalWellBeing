@@ -18,8 +18,6 @@ Data: Dallas Lifespan Brain Study ([Park et al., 2025](https://doi.org/10.1038/s
 | `08_figure5a_euler.R` | Euler diagrams from commonality outputs. |
 | `09_figure5b_relative_overlap.ipynb` | Relative overlap with MRI and age from commonality outputs. |
 
-Run script 04 before scripts 07–09.
-
 ## Inputs and execution
 
 Data and previously generated predictions are not bundled. Run from the repository root. Place the following inputs in `data/`, preserving the existing fold and model subdirectories:
@@ -29,7 +27,7 @@ Data and previously generated predictions are not bundled. Run from the reposito
 - `derivatives/` (first-level MRI prediction and ID CSVs, grouped by model and modality).
 - `modality_stacks/` (previous study's modality-specific stacking outputs, grouped by modality and model).
 
-Run scripts 01 and 02 before 03. Results are written to `results/cognitive_prediction/`, `results/stacking_no_ASL/` and `results/LMM/`. The assembled dataset is `results/LMM/LMM_dataset_corrected_modalities.csv`. Script 04 reads this dataset and writes its outputs under `results/LMM/modality_analysis/`. Script 05 uses outputs from 01; Figure 2 uses the predictions from scripts 01 and 02 and the earlier study's observed g-scores. Figures are written to `results/LMM/figures/`.
+Results are written to `results/cognitive_prediction/`, `results/stacking_no_ASL/` and `results/LMM/`. The assembled dataset is `results/LMM/LMM_dataset_corrected_modalities.csv`. Script 04 reads this dataset and writes its outputs under `results/LMM/modality_analysis/`. Script 05 uses outputs from 01; Figure 2 uses the predictions from scripts 01 and 02 and the earlier study's observed g-scores. Figures are written to `results/LMM/figures/`.
 
 Python: Jupyter, numpy, pandas, scipy, scikit-learn, xgboost, openpyxl, matplotlib, statsmodels.
 
